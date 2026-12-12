@@ -68,74 +68,74 @@ Pokedex Number,Pokemon,Link,HP,Attack,Defense,Speed,Special Attack,Special Defen
 51,Dugtrio,https://bulbapedia.bulbagarden.net/wiki/Dugtrio_(Pok%C3%A9mon),35,100,50,120,50,70,425,,Mole Pokémon,Ground,,0.7,33.3,1.0
 51,Dugtrio,https://bulbapedia.bulbagarden.net/wiki/Dugtrio_(Pok%C3%A9mon),35,100,60,110,50,70,425,Alolan Dugtrio,Mole Pokémon,Ground,Steel,0.7,66.6,1.0
 52,Meowth,https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon),40,45,35,90,40,40,290,,Scratch Cat Pokémon,Normal,,0.4,4.2,1.0
-52,Meowth,https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon),40,35,35,90,50,40,290,Alolan Meowth,Scratch Cat Pokémon,Normal,,0.4,4.2,1.0
-52,Meowth,https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon),50,65,55,40,40,40,290,Galarian Meowth,Scratch Cat Pokémon,Normal,,0.4,4.2,1.0
+52,Meowth,https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon),40,35,35,90,50,40,290,Alolan Meowth,Scratch Cat Pokémon,Dark,,0.4,4.2,1.0
+52,Meowth,https://bulbapedia.bulbagarden.net/wiki/Meowth_(Pok%C3%A9mon),50,65,55,40,40,40,290,Galarian Meowth,Scratch Cat Pokémon,Steel,,0.4,7.5,1.0
 53,Persian,https://bulbapedia.bulbagarden.net/wiki/Persian_(Pok%C3%A9mon),65,70,60,115,65,65,440,,Classy Cat Pokémon,Normal,,1.0,32.0,1.0
-53,Persian,https://bulbapedia.bulbagarden.net/wiki/Persian_(Pok%C3%A9mon),65,60,60,115,75,65,440,Alolan Persian,Classy Cat Pokémon,Normal,,1.0,32.0,1.0
+53,Persian,https://bulbapedia.bulbagarden.net/wiki/Persian_(Pok%C3%A9mon),65,60,60,115,75,65,440,Alolan Persian,Classy Cat Pokémon,Dark,,1.1,33.0,1.0
 54,Psyduck,https://bulbapedia.bulbagarden.net/wiki/Psyduck_(Pok%C3%A9mon),50,52,48,55,65,50,320,,Duck Pokémon,Water,,0.8,19.6,1.0
 55,Golduck,https://bulbapedia.bulbagarden.net/wiki/Golduck_(Pok%C3%A9mon),80,82,78,85,95,80,500,,Duck Pokémon,Water,,1.7,76.6,1.0
 56,Mankey,https://bulbapedia.bulbagarden.net/wiki/Mankey_(Pok%C3%A9mon),40,80,35,70,35,45,305,,Pig Monkey Pokémon,Fighting,,0.5,28.0,1.0
 57,Primeape,https://bulbapedia.bulbagarden.net/wiki/Primeape_(Pok%C3%A9mon),65,105,60,95,60,70,455,,Pig Monkey Pokémon,Fighting,,1.0,32.0,1.0
 58,Growlithe,https://bulbapedia.bulbagarden.net/wiki/Growlithe_(Pok%C3%A9mon),55,70,45,60,70,50,350,,Puppy Pokémon,Fire,,0.7,19.0,1.0
-58,Growlithe,https://bulbapedia.bulbagarden.net/wiki/Growlithe_(Pok%C3%A9mon),60,75,45,55,65,50,350,Hisuian Growlithe,Puppy Pokémon,Fire,,0.7,19.0,1.0
+58,Growlithe,https://bulbapedia.bulbagarden.net/wiki/Growlithe_(Pok%C3%A9mon),60,75,45,55,65,50,350,Hisuian Growlithe,Puppy Pokémon,Fire,Rock,0.8,22.7,1.0
 59,Arcanine,https://bulbapedia.bulbagarden.net/wiki/Arcanine_(Pok%C3%A9mon),90,110,80,95,100,80,555,,Legendary Pokémon,Fire,,1.9,155.0,1.0
-59,Arcanine,https://bulbapedia.bulbagarden.net/wiki/Arcanine_(Pok%C3%A9mon),95,115,80,90,95,80,555,Hisuian Arcanine,Legendary Pokémon,Fire,,1.9,155.0,1.0
+59,Arcanine,https://bulbapedia.bulbagarden.net/wiki/Arcanine_(Pok%C3%A9mon),95,115,80,90,95,80,555,Hisuian Arcanine,Legendary Pokémon,Fire,Rock,2.0,168.0,1.0
 60,Poliwag,https://bulbapedia.bulbagarden.net/wiki/Poliwag_(Pok%C3%A9mon),40,50,40,90,40,40,300,,Tadpole Pokémon,Water,,0.6,12.4,1.0
 61,Poliwhirl,https://bulbapedia.bulbagarden.net/wiki/Poliwhirl_(Pok%C3%A9mon),65,65,65,90,50,50,385,,Tadpole Pokémon,Water,,1.0,20.0,1.0
 62,Poliwrath,https://bulbapedia.bulbagarden.net/wiki/Poliwrath_(Pok%C3%A9mon),90,95,95,70,70,90,510,,Tadpole Pokémon,Water,Fighting,1.3,54.0,1.0
 63,Abra,https://bulbapedia.bulbagarden.net/wiki/Abra_(Pok%C3%A9mon),25,20,15,90,105,55,310,,Psi Pokémon,Psychic,,0.9,19.5,1.0
 64,Kadabra,https://bulbapedia.bulbagarden.net/wiki/Kadabra_(Pok%C3%A9mon),40,35,30,105,120,70,400,,Psi Pokémon,Psychic,,1.3,56.5,1.0
 65,Alakazam,https://bulbapedia.bulbagarden.net/wiki/Alakazam_(Pok%C3%A9mon),55,50,45,120,135,95,500,,Psi Pokémon,Psychic,,1.5,48.0,1.0
-65,Alakazam,https://bulbapedia.bulbagarden.net/wiki/Alakazam_(Pok%C3%A9mon),55,50,65,150,175,105,600,Mega Alakazam,Psi Pokémon,Psychic,,1.5,48.0,1.0
+65,Alakazam,https://bulbapedia.bulbagarden.net/wiki/Alakazam_(Pok%C3%A9mon),55,50,65,150,175,105,600,Mega Alakazam,Psi Pokémon,Psychic,,1.2,48.0,1.0
 66,Machop,https://bulbapedia.bulbagarden.net/wiki/Machop_(Pok%C3%A9mon),70,80,50,35,35,35,305,,Superpower Pokémon,Fighting,,0.8,19.5,1.0
 67,Machoke,https://bulbapedia.bulbagarden.net/wiki/Machoke_(Pok%C3%A9mon),80,100,70,45,50,60,405,,Superpower Pokémon,Fighting,,1.5,70.5,1.0
 68,Machamp,https://bulbapedia.bulbagarden.net/wiki/Machamp_(Pok%C3%A9mon),90,130,80,55,65,85,505,,Superpower Pokémon,Fighting,,1.6,130.0,1.0
 69,Bellsprout,https://bulbapedia.bulbagarden.net/wiki/Bellsprout_(Pok%C3%A9mon),50,75,35,40,70,30,300,,Flower Pokémon,Grass,Poison,0.7,4.0,1.0
 70,Weepinbell,https://bulbapedia.bulbagarden.net/wiki/Weepinbell_(Pok%C3%A9mon),65,90,50,55,85,45,390,,Flycatcher Pokémon,Grass,Poison,1.0,6.4,1.0
 71,Victreebel,https://bulbapedia.bulbagarden.net/wiki/Victreebel_(Pok%C3%A9mon),80,105,65,70,100,70,490,,Flycatcher Pokémon,Grass,Poison,1.7,15.5,1.0
-71,Victreebel,https://bulbapedia.bulbagarden.net/wiki/Victreebel_(Pok%C3%A9mon),80,125,85,70,135,95,590,Mega Victreebel,Flycatcher Pokémon,Grass,Poison,1.7,15.5,1.0
+71,Victreebel,https://bulbapedia.bulbagarden.net/wiki/Victreebel_(Pok%C3%A9mon),80,125,85,70,135,95,590,Mega Victreebel,Flycatcher Pokémon,Grass,Poison,4.5,125.5,1.0
 72,Tentacool,https://bulbapedia.bulbagarden.net/wiki/Tentacool_(Pok%C3%A9mon),40,40,35,70,50,100,335,,Jellyfish Pokémon,Water,Poison,0.9,45.5,1.0
 73,Tentacruel,https://bulbapedia.bulbagarden.net/wiki/Tentacruel_(Pok%C3%A9mon),80,70,65,100,80,120,515,,Jellyfish Pokémon,Water,Poison,1.6,55.0,1.0
 74,Geodude,https://bulbapedia.bulbagarden.net/wiki/Geodude_(Pok%C3%A9mon),40,80,100,20,30,30,300,,Rock Pokémon,Rock,Ground,0.4,20.0,1.0
-74,Geodude,https://bulbapedia.bulbagarden.net/wiki/Geodude_(Pok%C3%A9mon),40,80,100,20,30,30,300,Alolan Geodude,Rock Pokémon,Rock,Ground,0.4,20.0,1.0
+74,Geodude,https://bulbapedia.bulbagarden.net/wiki/Geodude_(Pok%C3%A9mon),40,80,100,20,30,30,300,Alolan Geodude,Rock Pokémon,Rock,Electric,0.4,20.3,1.0
 75,Graveler,https://bulbapedia.bulbagarden.net/wiki/Graveler_(Pok%C3%A9mon),55,95,115,35,45,45,390,,Rock Pokémon,Rock,Ground,1.0,105.0,1.0
-75,Graveler,https://bulbapedia.bulbagarden.net/wiki/Graveler_(Pok%C3%A9mon),55,95,115,35,45,45,390,Alolan Graveler,Rock Pokémon,Rock,Ground,1.0,105.0,1.0
+75,Graveler,https://bulbapedia.bulbagarden.net/wiki/Graveler_(Pok%C3%A9mon),55,95,115,35,45,45,390,Alolan Graveler,Rock Pokémon,Rock,Electric,1.0,110.0,1.0
 76,Golem,https://bulbapedia.bulbagarden.net/wiki/Golem_(Pok%C3%A9mon),80,120,130,45,55,65,495,,Megaton Pokémon,Rock,Ground,1.4,300.0,1.0
-76,Golem,https://bulbapedia.bulbagarden.net/wiki/Golem_(Pok%C3%A9mon),80,120,130,45,55,65,495,Alolan Golem,Megaton Pokémon,Rock,Ground,1.4,300.0,1.0
+76,Golem,https://bulbapedia.bulbagarden.net/wiki/Golem_(Pok%C3%A9mon),80,120,130,45,55,65,495,Alolan Golem,Megaton Pokémon,Rock,Electric,1.7,316.0,1.0
 77,Ponyta,https://bulbapedia.bulbagarden.net/wiki/Ponyta_(Pok%C3%A9mon),50,85,55,90,65,65,410,,Fire Horse Pokémon,Fire,,1.0,30.0,1.0
-77,Ponyta,https://bulbapedia.bulbagarden.net/wiki/Ponyta_(Pok%C3%A9mon),50,85,55,90,65,65,410,Galarian Ponyta,Fire Horse Pokémon,Fire,,1.0,30.0,1.0
+77,Ponyta,https://bulbapedia.bulbagarden.net/wiki/Ponyta_(Pok%C3%A9mon),50,85,55,90,65,65,410,Galarian Ponyta,Fire Horse Pokémon,Psychic,,0.8,24.0,1.0
 78,Rapidash,https://bulbapedia.bulbagarden.net/wiki/Rapidash_(Pok%C3%A9mon),65,100,70,105,80,80,500,,Fire Horse Pokémon,Fire,,1.7,95.0,1.0
-78,Rapidash,https://bulbapedia.bulbagarden.net/wiki/Rapidash_(Pok%C3%A9mon),65,100,70,105,80,80,500,Galarian Rapidash,Fire Horse Pokémon,Fire,,1.7,95.0,1.0
+78,Rapidash,https://bulbapedia.bulbagarden.net/wiki/Rapidash_(Pok%C3%A9mon),65,100,70,105,80,80,500,Galarian Rapidash,Fire Horse Pokémon,Psychic,Fairy,1.7,80.0,1.0
 79,Slowpoke,https://bulbapedia.bulbagarden.net/wiki/Slowpoke_(Pok%C3%A9mon),90,65,65,15,40,40,315,,Dopey Pokémon,Water,Psychic,1.2,36.0,1.0
-79,Slowpoke,https://bulbapedia.bulbagarden.net/wiki/Slowpoke_(Pok%C3%A9mon),90,65,65,15,40,40,315,Galarian Slowpoke,Dopey Pokémon,Water,Psychic,1.2,36.0,1.0
+79,Slowpoke,https://bulbapedia.bulbagarden.net/wiki/Slowpoke_(Pok%C3%A9mon),90,65,65,15,40,40,315,Galarian Slowpoke,Dopey Pokémon,Psychic,,1.2,36.0,1.0
 80,Slowbro,https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon),95,75,110,30,100,80,490,,Hermit Crab Pokémon,Water,Psychic,1.6,78.5,1.0
-80,Slowbro,https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon),95,75,180,30,130,80,590,Mega Slowbro,Hermit Crab Pokémon,Water,Psychic,1.6,78.5,1.0
-80,Slowbro,https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon),95,100,95,30,100,70,490,Galarian Slowbro,Hermit Crab Pokémon,Water,Psychic,1.6,78.5,1.0
+80,Slowbro,https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon),95,75,180,30,130,80,590,Mega Slowbro,Hermit Crab Pokémon,Water,Psychic,2.0,120.0,1.0
+80,Slowbro,https://bulbapedia.bulbagarden.net/wiki/Slowbro_(Pok%C3%A9mon),95,100,95,30,100,70,490,Galarian Slowbro,Hermit Crab Pokémon,Poison,Psychic,1.6,70.5,1.0
 81,Magnemite,https://bulbapedia.bulbagarden.net/wiki/Magnemite_(Pok%C3%A9mon),25,35,70,45,95,55,325,,Magnet Pokémon,Electric,Steel,0.3,6.0,1.0
 82,Magneton,https://bulbapedia.bulbagarden.net/wiki/Magneton_(Pok%C3%A9mon),50,60,95,70,120,70,465,,Magnet Pokémon,Electric,Steel,1.0,60.0,1.0
 83,Farfetch'd,https://bulbapedia.bulbagarden.net/wiki/Farfetch%27d_(Pok%C3%A9mon),52,90,55,60,58,62,377,,Wild Duck Pokémon,Normal,Flying,0.8,15.0,1.0
-83,Farfetch'd,https://bulbapedia.bulbagarden.net/wiki/Farfetch%27d_(Pok%C3%A9mon),52,95,55,55,58,62,377,Galarian Farfetch'd,Wild Duck Pokémon,Normal,Flying,0.8,15.0,1.0
+83,Farfetch'd,https://bulbapedia.bulbagarden.net/wiki/Farfetch%27d_(Pok%C3%A9mon),52,95,55,55,58,62,377,Galarian Farfetch'd,Wild Duck Pokémon,Fighting,,0.8,42.0,1.0
 84,Doduo,https://bulbapedia.bulbagarden.net/wiki/Doduo_(Pok%C3%A9mon),35,85,45,75,35,35,310,,Twin Bird Pokémon,Normal,Flying,1.4,39.2,1.0
 85,Dodrio,https://bulbapedia.bulbagarden.net/wiki/Dodrio_(Pok%C3%A9mon),60,110,70,110,60,60,470,,Triple Bird Pokémon,Normal,Flying,1.8,85.2,1.0
 86,Seel,https://bulbapedia.bulbagarden.net/wiki/Seel_(Pok%C3%A9mon),65,45,55,45,45,70,325,,Sea Lion Pokémon,Water,,1.1,90.0,1.0
 87,Dewgong,https://bulbapedia.bulbagarden.net/wiki/Dewgong_(Pok%C3%A9mon),90,70,80,70,70,95,475,,Sea Lion Pokémon,Water,Ice,1.7,120.0,1.0
 88,Grimer,https://bulbapedia.bulbagarden.net/wiki/Grimer_(Pok%C3%A9mon),80,80,50,25,40,50,325,,Sludge Pokémon,Poison,,0.9,30.0,1.0
-88,Grimer,https://bulbapedia.bulbagarden.net/wiki/Grimer_(Pok%C3%A9mon),80,80,50,25,40,50,325,Alolan Grimer,Sludge Pokémon,Poison,,0.9,30.0,1.0
+88,Grimer,https://bulbapedia.bulbagarden.net/wiki/Grimer_(Pok%C3%A9mon),80,80,50,25,40,50,325,Alolan Grimer,Sludge Pokémon,Poison,Dark,0.7,42.0,1.0
 89,Muk,https://bulbapedia.bulbagarden.net/wiki/Muk_(Pok%C3%A9mon),105,105,75,50,65,100,500,,Sludge Pokémon,Poison,,1.2,30.0,1.0
-89,Muk,https://bulbapedia.bulbagarden.net/wiki/Muk_(Pok%C3%A9mon),105,105,75,50,65,100,500,Alolan Muk,Sludge Pokémon,Poison,,1.2,30.0,1.0
+89,Muk,https://bulbapedia.bulbagarden.net/wiki/Muk_(Pok%C3%A9mon),105,105,75,50,65,100,500,Alolan Muk,Sludge Pokémon,Poison,Dark,1.0,52.0,1.0
 90,Shellder,https://bulbapedia.bulbagarden.net/wiki/Shellder_(Pok%C3%A9mon),30,65,100,40,45,25,305,,Bivalve Pokémon,Water,,0.3,4.0,1.0
 91,Cloyster,https://bulbapedia.bulbagarden.net/wiki/Cloyster_(Pok%C3%A9mon),50,95,180,70,85,45,525,,Bivalve Pokémon,Water,Ice,1.5,132.5,1.0
 92,Gastly,https://bulbapedia.bulbagarden.net/wiki/Gastly_(Pok%C3%A9mon),30,35,30,80,100,35,310,,Gas Pokémon,Ghost,Poison,1.3,0.1,1.0
 93,Haunter,https://bulbapedia.bulbagarden.net/wiki/Haunter_(Pok%C3%A9mon),45,50,45,95,115,55,405,,Gas Pokémon,Ghost,Poison,1.6,0.1,1.0
 94,Gengar,https://bulbapedia.bulbagarden.net/wiki/Gengar_(Pok%C3%A9mon),60,65,60,110,130,75,500,,Shadow Pokémon,Ghost,Poison,1.5,40.5,1.0
-94,Gengar,https://bulbapedia.bulbagarden.net/wiki/Gengar_(Pok%C3%A9mon),60,65,80,130,170,95,600,Mega Gengar,Shadow Pokémon,Ghost,Poison,1.5,40.5,1.0
+94,Gengar,https://bulbapedia.bulbagarden.net/wiki/Gengar_(Pok%C3%A9mon),60,65,80,130,170,95,600,Mega Gengar,Shadow Pokémon,Ghost,Poison,1.4,40.5,1.0
 95,Onix,https://bulbapedia.bulbagarden.net/wiki/Onix_(Pok%C3%A9mon),35,45,160,70,30,45,385,,Rock Snake Pokémon,Rock,Ground,8.8,210.0,1.0
 96,Drowzee,https://bulbapedia.bulbagarden.net/wiki/Drowzee_(Pok%C3%A9mon),60,48,45,42,43,90,328,,Hypnosis Pokémon,Psychic,,1.0,32.4,1.0
 97,Hypno,https://bulbapedia.bulbagarden.net/wiki/Hypno_(Pok%C3%A9mon),85,73,70,67,73,115,483,,Hypnosis Pokémon,Psychic,,1.6,75.6,1.0
 98,Krabby,https://bulbapedia.bulbagarden.net/wiki/Krabby_(Pok%C3%A9mon),30,105,90,50,25,25,325,,River Crab Pokémon,Water,,0.4,6.5,1.0
 99,Kingler,https://bulbapedia.bulbagarden.net/wiki/Kingler_(Pok%C3%A9mon),55,130,115,75,50,50,475,,Pincer Pokémon,Water,,1.3,60.0,1.0
 100,Voltorb,https://bulbapedia.bulbagarden.net/wiki/Voltorb_(Pok%C3%A9mon),40,30,50,100,55,55,330,,Ball Pokémon,Electric,,0.5,10.4,1.0
-100,Voltorb,https://bulbapedia.bulbagarden.net/wiki/Voltorb_(Pok%C3%A9mon),40,30,50,100,55,55,330,Hisuian Voltorb,Ball Pokémon,Electric,,0.5,10.4,1.0
+100,Voltorb,https://bulbapedia.bulbagarden.net/wiki/Voltorb_(Pok%C3%A9mon),40,30,50,100,55,55,330,Hisuian Voltorb,Ball Pokémon,Electric,Grass,0.5,13.0,1.0
 101,Electrode,https://bulbapedia.bulbagarden.net/wiki/Electrode_(Pok%C3%A9mon),60,50,70,150,80,80,490,,Ball Pokémon,Electric,,1.2,66.6,1.0
 101,Electrode,https://bulbapedia.bulbagarden.net/wiki/Electrode_(Pok%C3%A9mon),60,50,70,150,80,80,490,Hisuian Electrode,Ball Pokémon,Electric,,1.2,66.6,1.0
 102,Exeggcute,https://bulbapedia.bulbagarden.net/wiki/Exeggcute_(Pok%C3%A9mon),60,40,80,40,60,45,325,,Egg Pokémon,Grass,Psychic,0.4,2.5,1.0
